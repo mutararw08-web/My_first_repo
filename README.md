@@ -18,9 +18,9 @@ A minimal, responsive web application that fetches real-time weather data for ci
 - An OpenWeather API key (optional for demo mode).
 
 ### Installation
-1. Clone this repository:
+1. Clone this repository:https://github.com/mutararw08-web/My_first_repo
    ```bash
-git clone https://github.com
+git clone https://github.com/mutararw08-web/My_first_repo
  ```
 2. Open `index.html` in your browser.
 
